@@ -27,6 +27,7 @@ A portable Agent Skill that turns a game idea into a playable, tested, and maint
 autonomous-game-studio/
 ├── SKILL.md
 ├── README.md
+├── LICENSE
 ├── references/
 │   ├── game-design-guide.md
 │   ├── engine-selection.md
@@ -152,3 +153,10 @@ Scope rule: build a playable vertical slice first, then scale by milestone. Cut 
 
 - Use for building a complete game from scratch, for work that must be driven autonomously to a playable state, or when full delivery documentation is required
 - Do not use for a single code snippet, non-game software, or a design-only writing task
+
+---
+
+## 许可证 / License
+
+本项目采用 MIT License，详见 [LICENSE](LICENSE)。
+Released under the MIT License. See [LICENSE](LICENSE).
